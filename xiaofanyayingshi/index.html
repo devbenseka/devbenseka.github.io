@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小凡丫影视_小凡丫影视高清剧集资源_小凡丫影视影视评论与片单</title>
+<meta name="description" content="小凡丫影视以轻量片单、剧集解析与影评栏目为核心，提供小凡丫影视的高清剧集资讯、演员角色观察与每周更新推荐。">
+<meta name="keywords" content="小凡丫影视,高清剧集,影视评论,片单推荐,剧集解析">
+<meta name="theme-color" content="#12182b">
+<link rel="canonical" href="https://www.xiaofanyayingshi.example/">
+<meta property="og:title" content="小凡丫影视_高清剧集资源与影视评论站">
+<meta property="og:description" content="小凡丫影视专注剧集解析、片单推荐与角色观察，为重视内容质量的观众提供可读、可信、可收藏的观影参考。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.xiaofanyayingshi.example/#website",
+      "url": "https://www.xiaofanyayingshi.example/",
+      "name": "小凡丫影视",
+      "description": "小凡丫影视专注剧集解析、片单推荐与角色观察。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.xiaofanyayingshi.example/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.xiaofanyayingshi.example/#org",
+      "name": "小凡丫影视",
+      "url": "https://www.xiaofanyayingshi.example/",
+      "foundingDate": "2019-04-18",
+      "description": "小凡丫影视是一家以剧集解析和片单推荐为主的内容团队。",
+      "areaServed": "中国",
+      "knowsAbout": ["剧集解析", "影视评论", "片单推荐", "角色观察"]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#12182b;
+    --ink-2:#1c2440;
+    --paper:#f3f5fa;
+    --paper-2:#ffffff;
+    --brand:#e8564f;
+    --brand-2:#f2a93b;
+    --accent:#2f6fe0;
+    --line:#dde3ef;
+    --muted:#5a6480;
+    --shadow:0 14px 36px rgba(18,24,43,.12);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.8;
+    font-size:clamp(15px,.55vw + 13.5px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1180px,92vw);margin-inline:auto}
+  ::selection{background:var(--brand);color:#fff}
+
+  /* 顶部 */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:rgba(18,24,43,.96);
+    backdrop-filter:blur(8px);
+    color:#f3f5fa;
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .topbar-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.02em;font-size:1.16rem;white-space:nowrap}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;font-size:.92rem;font-weight:900;
+  }
+  .logo em{font-style:normal;color:var(--brand-2)}
+  .nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+  .nav a{
+    padding:.5rem .78rem;border-radius:999px;font-size:.94rem;color:#cdd5e8;
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.1);color:#fff}
+  .nav-toggle{
+    margin-left:auto;display:none;background:rgba(255,255,255,.1);color:#fff;
+    border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:.45rem .7rem;
+  }
+  .search{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+  .search input{
+    width:170px;padding:.48rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.22);
+    background:rgba(255,255,255,.08);color:#fff;font-size:.9rem;
+  }
+  .search input::placeholder{color:#9aa5c2}
+  .search button{
+    border:none;border-radius:999px;padding:.46rem .9rem;font-size:.88rem;
+    background:var(--brand);color:#fff;font-weight:600;
+  }
+  .search button:hover{background:#d84840}
+
+  /* 主视觉 */
+  .hero{
+    position:relative;color:#f6f8fd;overflow:hidden;
+    background:
+      radial-gradient(1100px 480px at 12% -10%,rgba(232,86,79,.45),transparent 60%),
+      radial-gradient(900px 460px at 92% 8%,rgba(47,111,224,.42),transparent 62%),
+      linear-gradient(180deg,#12182b,#1b2340 60%,#12182b);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:56px 56px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 78%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+  .pill{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.08em;
+    color:#ffd9a8;background:rgba(242,169,59,.14);border:1px solid rgba(242,169,59,.4);
+    padding:.32rem .8rem;border-radius:999px;
+  }
+  .hero h1{
+    font-size:clamp(1.85rem,4.4vw,3.05rem);line-height:1.25;margin:.9rem 0 .8rem;
+    letter-spacing:.01em;font-weight:800;
+  }
+  .hero h1 span{color:var(--brand-2)}
+  .hero p{margin:0 0 1.5rem;color:#ccd4e8;max-width:38em}
+  .cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,background .2s,color .2s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),#f2623a);color:#fff;box-shadow:0 10px 24px rgba(232,86,79,.35)}
+  .btn-primary:hover{transform:translateY(-2px)}
+  .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .stat-row{display:flex;flex-wrap:wrap;gap:1.6rem}
+  .stat b{display:block;font-size:1.42rem;color:#fff;line-height:1.2}
+  .stat span{font-size:.82rem;color:#9aa5c2}
+  .hero-art{
+    position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.42);
+    border:1px solid rgba(255,255,255,.14);
+  }
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(18,24,43,.82);
+    border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.55rem .85rem;font-size:.82rem;color:#e7ecf9;
+    backdrop-filter:blur(6px);
+  }
+
+  /* 通用板块 */
+  section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+  .sec-head{max-width:44em;margin-bottom:2rem}
+  .sec-tag{
+    display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;color:var(--brand);
+    background:rgba(232,86,79,.1);padding:.25rem .7rem;border-radius:6px;margin-bottom:.8rem;
+  }
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.35;margin:.2rem 0 .7rem;font-weight:800}
+  h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:700}
+  .sec-head p{color:var(--muted);margin:0}
+
+  .grid{display:grid;gap:1.25rem}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .g4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+  .g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+  .card{
+    background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d3e8}
+  .card-media{position:relative;background:#dde3ef}
+  .card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+  .card:hover .card-media img{transform:scale(1.05)}
+  .tag-chip{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(18,24,43,.86);color:#fff;
+    font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-body h3{margin:0;line-height:1.5;font-size:1.05rem}
+  .card-body p{margin:0;color:var(--muted);font-size:.92rem}
+  .meta{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#7b85a0;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#f7f9fd;
+    color:var(--muted);border-radius:999px;padding:.26rem .68rem;font-size:.8rem;transition:all .2s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand);background:#fff5f4}
+  .icon-btn.liked{background:rgba(232,86,79,.1);border-color:var(--brand);color:var(--brand);font-weight:700}
+  .icon-btn.saved{background:rgba(47,111,224,.1);border-color:var(--accent);color:var(--accent);font-weight:700}
+
+  /* 筛选条 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+    font-size:.88rem;color:var(--muted);transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand)}
+  .chip.active{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+  .filter-note{margin-left:auto;font-size:.85rem;color:var(--muted)}
+  .empty{display:none;padding:2.2rem 1rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* 关于 */
+  .about{background:linear-gradient(180deg,#fff,#eef2fa)}
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+  .about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .about-img img{aspect-ratio:5/4;object-fit:cover;width:100%}
+  .about-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.75rem}
+  .about-list li{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+    display:flex;gap:.7rem;font-size:.93rem;
+  }
+  .about-list b{color:var(--brand);white-space:nowrap}
+
+  /* 数据看板 */
+  .stats{background:var(--ink);color:#e8ecf7}
+  .stats h2{color:#fff}
+  .stats .sec-head p{color:#9aa5c2}
+  .stat-card{
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:1.3rem;transition:transform .2s,background .2s;
+  }
+  .stat-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.09)}
+  .stat-card b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-2);line-height:1.2}
+  .stat-card span{font-size:.86rem;color:#a8b2cd}
+  .stat-card p{margin:.5rem 0 0;font-size:.9rem;color:#c3cbe0}
+
+  /* 文章 / 解析 */
+  .article-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+    display:flex;flex-direction:column;gap:.6rem;transition:transform .2s,box-shadow .2s;
+  }
+  .article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .article-card p{margin:0;color:var(--muted);font-size:.93rem}
+  .article-card .meta{margin-top:auto}
+  .expand{
+    display:none;margin-top:.4rem;padding-top:.8rem;border-top:1px dashed var(--line);
+    color:#3d4763;font-size:.92rem;
+  }
+  .expand.open{display:block}
+  .link-btn{
+    align-self:flex-start;background:none;border:none;color:var(--accent);font-size:.88rem;
+    font-weight:700;padding:0;
+  }
+  .link-btn:hover{text-decoration:underline}
+
+  /* FAQ */
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .1rem;
+    transition:border-color .2s;
+  }
+  details+details{margin-top:.7rem}
+  details[open]{border-color:#c6d2e9;box-shadow:0 8px 20px rgba(18,24,43,.06)}
+  summary{
+    cursor:pointer;padding:.9rem 1.1rem;font-weight:700;list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";color:var(--brand);font-weight:900;font-size:1.2rem;line-height:1;
+    transition:transform .2s;
+  }
+  details[open] summary::after{transform:rotate(45deg)}
+  details .ans{padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem;margin:0}
+
+  /* 订阅 */
+  .cta-band{
+    background:linear-gradient(135deg,var(--ink),#23305a);color:#fff;border-radius:24px;
+    padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin-top:0}
+  .cta-band p{color:#bcc5dd;margin:0}
+  .form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .form input{
+    flex:1 1 180px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);
+    background:rgba(255,255,255,.08);color:#fff;
+  }
+  .form input::placeholder{color:#98a3c0}
+  .form button{
+    border:none;border-radius:999px;padding:.75rem 1.5rem;font-weight:700;
+    background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  }
+  .form button:hover{filter:brightness(1.06)}
+  .form-msg{margin:.6rem 0 0;font-size:.87rem;color:#ffd9a8;min-height:1.4em}
+
+  /* 页脚 */
+  footer{background:#0d1222;color:#93a0bf;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.1)}
+  footer h4{color:#e7ecf9;margin:0 0 .8rem;font-size:.98rem}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  footer a:hover{color:var(--brand-2)}
+  .foot-bottom{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;padding-top:1.2rem;font-size:.84rem;color:#6f7b99}
+  .foot-brand{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+
+  /* 悬浮工具 */
+  .float-tools{
+    position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;
+  }
+  .float-tools button{
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;
+    box-shadow:0 8px 20px rgba(18,24,43,.16);color:var(--ink);font-size:1rem;display:grid;place-items:center;
+    transition:transform .2s,background .2s,color .2s;
+  }
+  .float-tools button:hover{transform:translateY(-3px);background:var(--ink);color:#fff}
+  #toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+  #toTop.show{opacity:1;pointer-events:auto}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+    background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr}
+    .hero-art{order:-1}
+    .about-grid{grid-template-columns:1fr}
+    .cta-band{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    .nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#12182b;padding:.8rem 5vw 1.1rem;border-bottom:1px solid rgba(255,255,255,.1);
+    }
+    .nav.open{display:flex}
+    .nav a{padding:.7rem .9rem;border-radius:10px}
+    .search{margin:0;width:100%}
+    .search input{flex:1;width:auto}
+    .topbar-inner{min-height:58px;position:relative}
+    .stat-row{gap:1.1rem}
+    .filter-note{margin-left:0;width:100%}
+    .float-tools{right:.7rem;bottom:.8rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="小凡丫影视 首页">
+      <span class="logo-mark" aria-hidden="true">小</span>
+      <span>小凡丫<em>影视</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#library">片单库</a>
+      <a href="#about">关于团队</a>
+      <a href="#review">剧集解析</a>
+      <a href="#data">数据观察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅更新</a>
+      <form class="search" role="search" id="searchForm" aria-label="站内检索">
+        <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索小凡丫影视片单</label>
+        <input id="searchInput" type="search" placeholder="搜索剧集或关键词" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="pill">2026 冬季档 · 小凡丫影视观察</span>
+        <h1 id="heroTitle">小凡丫影视：把剧集讲清楚，把片单选明白</h1>
+        <p>小凡丫影视是一个专注剧集解析与片单推荐的品牌内容站。我们不追热搜式喧哗，而是围绕人物弧光、叙事结构与视听语言，为观众提供可读、可信、可收藏的观影参考。每一份片单都经过选题讨论与二轮复核，力求让打开页面的你，在十分钟内找到今晚真正想看的剧。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#library">浏览精选片单 →</a>
+          <a class="btn btn-ghost" href="#review">阅读剧集解析</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>420+</b><span>已整理片单条目</span></div>
+          <div class="stat"><b>1,860</b><span>篇剧集解析长文</span></div>
+          <div class="stat"><b>7 年</b><span>持续内容沉淀</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="小凡丫影视编辑部在讨论剧集片单与分镜节奏" loading="eager" width="1000" height="750">
+        <div class="hero-badge">本期主题：长线叙事的耐心</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">CURATED</span>
+        <h2 id="libTitle">小凡丫影视精选片单库</h2>
+        <p>片单库按照观众常问的“今晚看点啥”来组织，覆盖悬疑、都市、年代、动画与纪录等类型。你可以用下方标签筛选，也可以直接使用右上角搜索框检索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="年代">年代</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前筛选：全部（共 6 条）</span>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+
+        <article class="card" data-type="悬疑" data-title="长夜回声">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="小凡丫影视悬疑片单《长夜回声》的雨夜街巷氛围剧照" width="800" height="500">
+            <span class="tag-chip">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《长夜回声》：把悬念藏进广播与记忆里</h3>
+            <p>一桩旧案被深夜电台重新提起，线索散落在十二段录音之中。小凡丫影视认为，这部剧最大的耐看之处在于它不急于反转，而是让角色先学会怀疑自己。</p>
+            <div class="meta">
+              <button class="icon-btn like" data-count="128">♡ 128</button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span>2026-11-28</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="都市" data-title="迟到十二分钟">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="小凡丫影视都市片单《迟到十二分钟》中的老式放映厅场景" width="800" height="500">
+            <span class="tag-chip">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>《迟到十二分钟》：普通人的体面与狼狈</h3>
+            <p>通勤、加班、租房与相亲，剧集把镜头对准城市里最难被看见的那群人。它的台词密集却不吵闹，人物每一次退让都留有余地，适合在疲惫的夜里安静看完。</p>
+            <div class="meta">
+              <button class="icon-btn like" data-count="96">♡ 96</button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span>2026-11-21</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="年代" data-title="旧厂区的夏天">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="小凡丫影视年代片单《旧厂区的夏天》的胶片放映与旧机械氛围" width="800" height="500">
+            <span class="tag-chip">年代</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧厂区的夏天》：一代人的集体记忆</h3>
+            <p>从厂办影院到职工食堂，服化道克制而扎实。小凡丫影视在二轮复核时特别注意到它对声音的处理——机床声、蝉鸣与广播体操交织，构成了年代的真实底色。</p>
+            <div class="meta">
+              <button class="icon-btn like" data-count="154">♡ 154</button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span>2026-11-14</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="纸月亮邮局">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=800&q=70" alt="小凡丫影视动画片单《纸月亮邮局》的暖色手绘质感画面" width="800" height="500">
+            <span class="tag-chip">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>《纸月亮邮局》：给成年人的一封慢信</h3>
+            <p>城市里有一座只在雨天开门的邮局，寄出去的信任性要等十年才抵达。画面用色温暖，节奏舒缓，小凡丫影视把它放在“适合与孩子一起看”的推荐栏第三位。</p>
+            <div class="meta">
+              <button class="icon-btn like" data-count="203">♡ 203</button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span>2026-11-07</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-title="一条街的七年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="小凡丫影视纪录片单《一条街的七年》记录的清晨街景与行人" width="800" height="500">
+            <span class="tag-chip">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>《一条街的七年》：时间才是最好的剧作</h3>
+            <p>摄制组用七年时间跟拍一条正在改造的街区，记录下店铺更迭与邻里关系的变化。它没有解说词式的煽情，却让观众在小凡丫影视的影评区留下大量长评。</p>
+            <div class="meta">
+              <button class="icon-btn like" data-count="77">♡ 77</button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span>2026-10-30</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-title="雾中档案">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="小凡丫影视悬疑片单《雾中档案》的雾林取景剧照" width="800" height="500">
+            <span class="tag-chip">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾中档案》：双线剪辑的得与失</h3>
+            <p>调查线与回忆线交替推进，前六集铺垫扎实，中段略显拖沓。小凡丫影视给出 7.8 分的综合评价，并建议观众在看完第四集后再决定是否追下去。</p>
+            <div class="meta">
+              <button class="icon-btn like" data-count="112">♡ 112</button>
+              <button class="icon-btn save">☆ 收藏</button>
+              <span>2026-10-22</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有匹配到相关片单，试试其他关键词，或清空筛选后再看看。</p>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div>
+        <span class="sec-tag">ABOUT</span>
+        <h2 id="aboutTitle">关于小凡丫影视这支内容团队</h2>
+        <p style="color:var(--muted)">小凡丫影视成立于 2019 年，最初只是几位影迷在周末写的观剧笔记，如今发展为一个稳定更新的剧集内容品牌。我们坚持三件事：不写未看过的剧，不用夸张标题换点击，不把复杂的作品简单塞进一个标签。</p>
+        <ul class="about-list">
+          <li><b>选题会</b><span>每周一次，按观众提问的热度与作品价值共同排序，避免盲目跟风。</span></li>
+          <li><b>二轮复核</b><span>每篇解析至少两人通读，检查剧情细节、时间线与人物关系表述。</span></li>
+          <li><b>可读性</b><span>控制段落长度与术语比例，让没看过剧的人也能读懂论证逻辑。</span></li>
+          <li><b>长期维护</b><span>高分片单每季度回访一次，删去已不再适合推荐的条目并说明原因。</span></li>
+        </ul>
+      </div>
+      <figure class="about-img" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=900&q=70" alt="小凡丫影视编辑部白板上的片单讨论与人物关系图" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section id="review" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">ANALYSIS</span>
+        <h2 id="reviewTitle">小凡丫影视剧集解析与影评专栏</h2>
+        <p>这里的文字偏向“拆解”，而不是“复述”。每篇文章只回答一个问题：这部剧为什么值得看，或者为什么有人看不下去。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="article-card">
+          <h3>叙事结构：慢热的剧为什么总在第三集翻身</h3>
+          <p>观众对节奏的耐心是有额度的。小凡丫影视在复盘近十二部慢热作品时发现，那些最终被认可的剧集，几乎都在前两集埋下了一个足够具体的“未完成事件”。</p>
+          <div class="expand" id="exp1">
+            所谓未完成事件，可以是一封没寄出的信、一块没修好的表，或是一句被打断的道歉。它不承担解释世界观的任务，只负责给观众一个继续看下去的理由。等到第三集问题被部分揭开，人物的行为就该与第一集形成对照，这时候观众才会意识到自己早已投入。真正高明的慢热不是拖，而是把节奏放慢，把信息密度留给值得的角色。
+          </div>
+          <button class="link-btn" data-expand="exp1" aria-expanded="false">展开全文</button>
+          <div class="meta">
+            <button class="icon-btn like" data-count="66">♡ 66</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <span>编辑 · 沈雁</span>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <h3>角色观察：反派写好了，主角才算立住</h3>
+          <p>一部剧的可信度，往往取决于它是否愿意给对手足够的动机。小凡丫影视在看片会上讨论最多的，就是那些“坏得有道理”的角色如何反过来照亮主角。</p>
+          <div class="expand" id="exp2">
+            当反派只是功能性的障碍，主角的胜利就没有重量。相反，如果对手的行为逻辑经得起推敲，观众的注意力会被迫回到主角的选择上：他为什么不能妥协？他放弃了什么？这类问题比单纯的正邪对立更能留下余味。因此，我们在写解析时会专门列出双方的信息差节点，看编剧是否有意识地把冲突建立在认知差异而非巧合之上。
+          </div>
+          <button class="link-btn" data-expand="exp2" aria-expanded="false">展开全文</button>
+          <div class="meta">
+            <button class="icon-btn like" data-count="89">♡ 89</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <span>编辑 · 柯明远</span>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <h3>视听语言：为什么这部剧的镜头总在退后</h3>
+          <p>镜头距离决定观众与角色的心理位置。退后的机位让环境成为叙事的一部分，也让孤独的人物显得更加真实。</p>
+          <div class="expand" id="exp3">
+            在家庭题材中，小凡丫影视观察到一种常见的处理：当人物情绪即将失控，摄影机不推近，反而缓缓后撤，直到角色被门框、走廊或窗格完整包围。这样的画面传递的是无处可逃，而不是单纯的情绪渲染。理解这一点，再看那些被称赞“有电影感”的剧集，就会发现所谓质感往往来自克制，而不是堆叠长镜头。
+          </div>
+          <button class="link-btn" data-expand="exp3" aria-expanded="false">展开全文</button>
+          <div class="meta">
+            <button class="icon-btn like" data-count="54">♡ 54</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <span>编辑 · 沈雁</span>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <h3>观众心理：我们为什么愿意为“没说完”的故事买单</h3>
+          <p>开放式结局争议不断，但数据说明，真正让人反复回看的恰恰是那些留白的收尾。小凡丫影视从评论区整理出三条普遍规律。</p>
+          <div class="expand" id="exp4">
+            第一条是留白必须可解释，而不是随机；第二条是人物必须完成某种内心的移动，哪怕外部事件没有结论；第三条是最后一个镜头要回应开篇的意象，让观众在结束的瞬间感到闭环。满足这三条，开放结局才会被接受为审美选择，而不是编剧的偷懒。
+          </div>
+          <button class="link-btn" data-expand="exp4" aria-expanded="false">展开全文</button>
+          <div class="meta">
+            <button class="icon-btn like" data-count="71">♡ 71</button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <span>编辑 · 柯明远</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="stats" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag" style="color:#ffd9a8;background:rgba(242,169,59,.16)">DATA</span>
+        <h2 id="dataTitle">小凡丫影视年度内容观察</h2>
+        <p>基于站内片单点击、收藏与评论关键词的统计结果，我们希望用数据说明观众真正的选择，也为下一季选题提供依据。</p>
+      </div>
+      <div class="grid g4">
+        <div class="stat-card">
+          <b>68%</b>
+          <span>观众最看重“前两集是否交代清楚”</span>
+          <p>人物动机与时代背景交代越早，弃剧率越低。我们在片单说明中会优先标注这一点。</p>
+        </div>
+        <div class="stat-card">
+          <b>2.4 倍</b>
+          <span>带解析的片单点击更活跃</span>
+          <p>相比只有简介的条目，附上结构分析的推荐页平均停留时长明显更高。</p>
+        </div>
+        <div class="stat-card">
+          <b>53%</b>
+          <span>收藏行为发生在夜间 21 点后</span>
+          <p>因此小凡丫影视把大部分更新安排在晚间，方便观众随时翻看。</p>
+        </div>
+        <div class="stat-card">
+          <b>4.6/5</b>
+          <span>读者对片单可靠性的平均评价</span>
+          <p>我们保留差评并公开回应，这是内容可信度的一部分，而不是装饰。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于小凡丫影视的常见问题</h2>
+        <p>以下是读者在评论区和邮件里问得最多的几个问题，我们整理成可以直接展开阅读的答案。</p>
+      </div>
+      <div>
+        <details open>
+          <summary>小凡丫影视的片单多久更新一次？</summary>
+          <p class="ans">常规片单每月更新一次，重大档期会额外增加临时榜单。高分推荐条目每季度回访，若某部作品因版权或评价变化不再适合推荐，我们会在条目下方注明调整原因，而不是直接删除。</p>
+        </details>
+        <details>
+          <summary>为什么有的剧集只写了解析，没有放进推荐片单？</summary>
+          <p class="ans">解析栏目关注的是叙事方法与行业现象，它和推荐标准并不完全重合。有些作品在结构上很有讨论价值，但观看门槛高、受众窄，因此我们只在解析里讨论它，不把它列入“适合大多数人”的片单。</p>
+        </details>
+        <details>
+          <summary>站内搜索能不能搜到具体的角色名？</summary>
+          <p class="ans">可以。搜索框支持对片单标题、类型与简介进行实时匹配。输入角色名或关键词后若返回空结果，页面会提示你可以尝试其他词或清空筛选。我们也建议用更短的关键词，例如输入类型词或片名片段。</p>
+        </details>
+        <details>
+          <summary>如何把喜欢的片单分享给朋友？</summary>
+          <p class="ans">每张卡片下方都提供收藏按钮，用于在本页记录你的选择；页面右下角提供快捷复制链接的入口，点击后会出现提示。若你需要把链接分享给朋友，复制地址栏中的锚点链接即可直接定位到对应栏目。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">订阅小凡丫影视更新</h2>
+          <p>每周一封邮件，包含本期片单增补、一篇精选剧集解析，以及我们下一季正在筹备的选题方向。不推送广告，不做营销轰炸，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="logo-mark" aria-hidden="true">小</span>
+          <span>小凡丫影视</span>
+        </div>
+        <p>小凡丫影视致力于把剧集讲清楚，把片单选明白。我们相信好的推荐是具体、克制、经得起重看的。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#library">精选片单库</a></li>
+          <li><a href="#review">剧集解析专栏</a></li>
+          <li><a href="#data">年度观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>团队信息</h4>
+        <ul>
+          <li><a href="#about">关于小凡丫影视</a></li>
+          <li><a href="#about">选题与复核机制</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>邮箱：editor@xiaofanyayingshi.example</li>
+          <li>合作：brand@xiaofanyayingshi.example</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小凡丫影视 · 内容版权归本站所有</span>
+      <span>本站解析与片单均为编辑团队独立整理，仅供观影参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="copyLink" aria-label="复制当前页面链接" title="复制链接">🔗</button>
+  <button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 关闭" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && mainNav.classList.contains("open")){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var emptyState = document.getElementById("emptyState");
+  var filterNote = document.getElementById("filterNote");
+  var searchInput = document.getElementById("searchInput");
+  var currentFilter = "all";
+
+  function applyFilter(){
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute("data-type");
+      var text = (card.getAttribute("data-title") + " " + card.textContent).toLowerCase();
+      var typeOk = (currentFilter === "all") || (type === currentFilter);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = typeOk && kwOk;
+      card.style.display = visible ? "" : "none";
+      if(visible) shown++;
+    });
+    emptyState.style.display = shown === 0 ? "block" : "none";
+    var label = currentFilter === "all" ? "全部" : currentFilter;
+    filterNote.textContent = "当前筛选：" + label + "（共 " + shown + " 条）";
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      currentFilter = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  document.getElementById("searchForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    applyFilter();
+    if(cards.every(function(c){ return c.style.display === "none"; })){
+      toast("没有找到匹配的片单，换个关键词试试");
+    }else{
+      document.getElementById("library").scrollIntoView({behavior:"smooth"});
+    }
+  });
+
+  searchInput.addEventListener("input", function(){
+    if(searchInput.value.trim() === ""){
+      applyFilter();
+    }
+  });
+
+  /* 点赞与收藏状态 */
+  document.addEventListener("click", function(e){
+    var btn = e.target.closest(".icon-btn");
+    if(!btn) return;
+    if(btn.classList.contains("like")){
+      var base = parseInt(btn.getAttribute("data-count"), 10) || 0;
+      if(btn.classList.contains("liked")){
+        btn.classList.remove("liked");
+        btn.textContent = "♡ " + base;
+        toast("已取消点赞");
+      }else{
+        btn.classList.add("liked");
+        btn.textContent = "♥ " + (base + 1);
+        toast("感谢点赞，小凡丫影视已记录");
+      }
+    }
+    if(btn.classList.contains("save")){
+      if(btn.classList.contains("saved")){
+        btn.classList.remove("saved");
+        btn.textContent = "☆ 收藏";
+        toast("已取消收藏");
+      }else{
+        btn.classList.add("saved");
+        btn.textContent = "★ 已收藏";
+        toast("已加入你的收藏列表");
+      }
+    }
+  });
+
+  /* 评论/长文展开 */
+  document.querySelectorAll(".link-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var target = document.getElementById(btn.getAttribute("data-expand"));
+      if(!target) return;
+      var open = target.classList.toggle("open");
+      btn.textContent = open ? "收起全文" : "展开全文";
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    function done(){ toast("链接已复制到剪贴板"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast("复制失败，请手动复制地址栏"); });
+    }else{
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand("copy"); done(); }catch(err){ toast("复制失败，请手动复制地址栏"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ toTop.classList.add("show"); }
+    else{ toTop.classList.remove("show"); }
+  }, {passive:true});
+
+  /* 订阅表单 */
+  document.getElementById("subForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var input = document.getElementById("subEmail");
+    var msg = document.getElementById("subMsg");
+    var val = (input.value || "").trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      msg.textContent = "请输入有效的邮箱地址，例如 name@example.com";
+      input.focus();
+      return;
+    }
+    msg.textContent = "订阅成功，每周更新将在下个周一发送到 " + val;
+    input.value = "";
+    toast("订阅成功，感谢关注小凡丫影视");
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
